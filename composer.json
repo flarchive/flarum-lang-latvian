@@ -1,0 +1,33 @@
+{
+	"name": "flarum-lang/latvian",
+	"description": "Latvian Language Pack for Flarum",
+	"type": "flarum-extension",
+	"keywords": [
+		"flarum-locale"
+	],
+	"homepage": "https://github.com/flarum-lang/latvian",
+	"license": "MIT",
+	"support": {
+		"issues": "https://github.com/flarum-lang/latvian/issues",
+		"forum": "https://discuss.flarum.org/d/40199",
+		"source": "https://github.com/flarum-lang/latvian"
+	},
+	"require": {
+		"flarum/core": "^2.0"
+	},
+	"extra": {
+		"flarum-extension": {
+			"title": "Latvian",
+			"category": "language",
+			"icon": {
+				"image": "icon.svg",
+				"backgroundSize": "cover",
+				"backgroundPosition": "center"
+			}
+		},
+		"flarum-locale": {
+			"code": "lv",
+			"title": "Latviešu"
+		}
+	}
+}
